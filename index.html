@@ -9,4 +9,15 @@
     <h1>Hello world</h1>
     <p>My new web site</p>
   </body>
+  <canvas width="300" height="100">
+    Désolé, votre navigateur ne prend pas en charge &lt;canvas&gt;.
+  </canvas>
+
+  <script>
+    var canvas = document.querySelector("canvas");
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "green";
+    // Ajoute un rectangle en (10, 10) de taille 100×100 pixels
+    ctx.fillRect(10, 10, 100, 100);
+  </script>
 </html>
